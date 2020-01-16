@@ -3,8 +3,8 @@
 + awake
 + boing
 + earthbound
-+ Ekombi
-+ foulplay
++ [[ekombi|ekombi]]
++ [[foulplay|foulplay]]
 + glut
 + loom
 + medow physics
@@ -13,21 +13,21 @@
 + orca
 + punchcard
 + mangl
-+ shfts
++ [[shfts|shfts]]
 + step
-+ strides
++ [[strides|strides]]
 + timber
 + timeparty
 + traffic
 + vials
-+ zellen
++ [[zellen|zellen]]
 
 ## **not working**
 + [[playfair|playfair]]
 + cheat_codes
 + cranes
 + fm7
-+ isoseq
++ [[isoseq|isoseq]]
 + less concepts
 + strum
-+ takt
++ [[takt|takt]]
