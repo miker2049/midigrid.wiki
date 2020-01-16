@@ -1,5 +1,3 @@
-# strides
-
 ## implementation
 
 ## useage notes
