@@ -1,5 +1,3 @@
-# isoseq
-
 ## implementation
 
 ## useage notes
