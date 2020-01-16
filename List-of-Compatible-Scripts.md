@@ -23,7 +23,7 @@
 + zellen
 
 ## **not working**
-+ [playfair](playfair.md)
++ [[playfair|playfair]]
 + cheat_codes
 + cranes
 + fm7
