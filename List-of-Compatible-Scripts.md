@@ -4,7 +4,7 @@
 + boing
 + earthbound
 + Ekombi
-+ foulplay(kow refresh rate)
++ foulplay
 + glut
 + loom
 + medow physics
