@@ -1,5 +1,3 @@
-# foulplay
-
 ## implementation
 
 
