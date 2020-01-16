@@ -1,5 +1,3 @@
-# shfts
-
 ## implementation
 
 ## useage notes
