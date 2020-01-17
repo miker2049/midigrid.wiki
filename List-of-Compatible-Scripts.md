@@ -29,6 +29,6 @@
 + [[cheat_codes|cheat_codes]]
 + [[cranes|cranes]]
 + [[isoseq|isoseq]]
-+ [[less concepts|less concepts]]
++ [[less_concepts|less_concepts]]
 + [[strum|strum]]
 + [[takt|takt]]
