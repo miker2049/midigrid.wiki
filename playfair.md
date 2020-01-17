@@ -1,8 +1,8 @@
 # playfair
 
 ## implementation
-    local grid = include 'midigrid/lib/mg_128'
-    local g = grid.connect()
+the lib needs to be invoked in 2 locations
++ line 20 of playfair.lua
 
 ## issues/errors
-+ script runs and no errors appear in matron but no keys light up and keypresses gives no response 
++ script runs and no errors appear in matron but no keys light up and keypresses gives no response
