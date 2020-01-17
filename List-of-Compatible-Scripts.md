@@ -1,33 +1,33 @@
 ## **working**
-+ earthsea
-+ awake
-+ boing
-+ earthbound
++ [[earthsea|earthsea]]
++ [[awake|awake]]
++ [[boing|boing]]
++ [[earthbound|earthbound]]
 + [[ekombi|ekombi]]
 + [[foulplay|foulplay]]
-+ glut
-+ loom
-+ medow physics
-+ mlr
-+ molly the poly
-+ orca
-+ punchcard
-+ mangl
++ [[glut|glut]]
++ [[loom|loom]]
++ [[medow physics|medow physics]]
++ [[mlr|mlr]]
++ [[molly the poly|molly the poly]]
++ [[orca|orca]]
++ [[punchcard|punchcard]]
++ [[mangl|mangl]]
 + [[shfts|shfts]]
-+ step
++ [[step|step]]
 + [[strides|strides]]
-+ timber
-+ timeparty
-+ traffic
-+ vials
++ [[timber|timber]]
++ [[timeparty|timeparty]]
++ [[traffic|traffic]]
++ [[vials|vials]]
 + [[zellen|zellen]]
 
 ## **not working**
 + [[playfair|playfair]]
-+ cheat_codes
-+ cranes
-+ fm7
++ [[cheat_codes|cheat_codes]]
++ [[cranes|cranes]]
++ [[fm7|fm7]]
 + [[isoseq|isoseq]]
-+ less concepts
-+ strum
++ [[less concepts|less concepts]]
++ [[strum|strum]]
 + [[takt|takt]]
