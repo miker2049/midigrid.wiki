@@ -9,9 +9,9 @@ currently supported devices are the launchpad, launchpad mini, launchpad mk2 (RG
 Then, in whatever script you are working in, it works well to override the global grid object with our own local one:
 ```lua
 --adding this to script to use and 8x8 gird
-local grid = include('cheapskate/lib/midigrid')
+local grid = include('midigrid/lib/mg_64')
 --or this to use an 8x16 grid
-local grid = include('cheapskate/lib/midigrid_2pages')
+local grid = include('midigrid/lib/mg_128')
 --which allows this call to work with our midi grid
 local g = grid.connect()
 ```
