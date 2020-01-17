@@ -5,7 +5,7 @@ the lib needs to be invoked at
 + line 824 of cheat_codes.lua
 
 ## issues/errors
-+ script gives init error at launch, engine appears to continue running and the inital button grid appears on launch pad but does not upadate button presses appear to register. seems to be an issue with how cheat codes draws it's ui possibly related to the interactive help functions.
++ script gives init error at launch, engine appears to continue running and the inital button grid appears on launch pad but does not upadate button presses appear to register. Might to be an issue with how cheat codes draws it's ui possibly related to the interactive help functions.
 
    `SCRIPT ERROR: init
     /home/we/dust/code/cheat_codes/cheat_codes.lua:932: attempt to perform arithmetic on a nil value (field 'alt')
