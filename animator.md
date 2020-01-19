@@ -1,4 +1,4 @@
-https://llllllll.co/t/animator/28242/6
+https://llllllll.co/t/animator/28242
 
 ## implementation
 the lib needs to be invoked in 2 locations
