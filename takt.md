@@ -7,7 +7,8 @@ the lib needs to be invoked at
 
 ## notes and issues
 + the sequencing and sampling views work correctly but entering the pattern view, alt view and shift view casuses the script to crash. freezing norns and greatly slowing the refresh and brightness of the launchpad
-+ the freezing behaviour can be corrected by lowing the rate of the blicking at line 476 by changing the fraction at the end of the line
++ the freezing behaviour can be corrected by lowing the rate of the blicking at line 476 by changing the fraction at the end of the line but this breaks any timing linked display functions like playing progress bar
 ```     
 476   redraw_metro = metro.init(function(stage) redraw() g:redraw() blink = (blink + 1) % 17 end, 1/30)
 ```
++ launchpads have a pulse and flash command with speed controled by a midi clock is there anyway we could take advatage of this in scripts that use large numbers of flashing elements?
