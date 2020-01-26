@@ -7,5 +7,5 @@ the lib needs to be invoked at
 
 ## notes and issues
 + the sequencing and sampling views work correctly but entering the pattern view, alt view and shift view casuses the script to crash. freezing norns and greatly slowing the refresh and brightness of the launchpad
-+ could be an issue with how many led's are lit at once but other scripts seem to have no issue with so is most likely an issue with refresh rate and use of the blink command
-+ launch pad devices have a built in pulse command could we replace the usage of blink with that pulse command to reduce the strain on resources??
++ the freezing behaviour can be corrected by lowing the rate of the blicking at line 476 by changing the fraction at the end of the line
+++ redraw_metro = metro.init(function(stage) redraw() g:redraw() blink = (blink + 1) % 17 end, 1/30)
