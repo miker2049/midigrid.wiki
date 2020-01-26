@@ -8,4 +8,4 @@ the lib needs to be invoked at
 ## notes and issues
 + the sequencing and sampling views work correctly but entering the pattern view, alt view and shift view casuses the script to crash. freezing norns and greatly slowing the refresh and brightness of the launchpad
 + the freezing behaviour can be corrected by lowing the rate of the blicking at line 476 by changing the fraction at the end of the line
-    redraw_metro = metro.init(function(stage) redraw() g:redraw() blink = (blink + 1) % 17 end, 1/30)
+     redraw_metro = metro.init(function(stage) redraw() g:redraw() blink = (blink + 1) % 17 end, 1/30)
