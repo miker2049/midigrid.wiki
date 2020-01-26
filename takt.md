@@ -11,4 +11,4 @@ the lib needs to be invoked at
 ```     
 476   redraw_metro = metro.init(function(stage) redraw() g:redraw() blink = (blink + 1) % 17 end, 1/30)
 ```
-+ launchpads have a pulse and flash command with speed controled by a midi clock is there anyway we could take advatage of this in scripts that use large numbers of flashing elements?
++ launchpads have a pulse and flash sys ex commands with speed controled by a midi clock is there anyway we could take advatage of this in scripts that use large numbers of flashing elements?
