@@ -6,6 +6,7 @@ the lib needs to be invoked at
 + line 23 of takt.lua
 
 ## notes and issues
+Tested on Luanchpad mk2
 + the sequencing and sampling views work correctly but entering the pattern view, alt view and shift view casuses the script to crash. freezing norns and greatly slowing the refresh and brightness of the launchpad
 + the freezing behaviour can be corrected by lowing the rate of the blicking at line 476, changing the fraction at the end of the line. However this reduces the refeshrate of any timing linked display functions like the sequence progress bar.
 ```     
