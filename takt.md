@@ -1,6 +1,6 @@
 https://llllllll.co/t/takt/21032
 
-Version 2.0
+Version 2.0 Tested 27/01/2020
 
 ## implementation
 the lib needs to be invoked at
