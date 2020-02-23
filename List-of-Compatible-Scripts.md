@@ -32,6 +32,6 @@
 + [[strum|strum]]
 + [[takt|takt]]
 + [[vials|vials]]
-
++ [[quence|quence]]
 ## **untested**
 + [[patchwork|patchwork]]
