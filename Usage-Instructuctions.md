@@ -1,5 +1,5 @@
 ## instructions for use
-Install by downloading this repo into your dust scripts folder, and calling the library like regular norns libraries, i.e, `include('midigrid/lib/midigrid')`.  
+Install by downloading this repo into your dust scripts folder, and calling the library like regular norns libraries, i.e, `include('midigrid/lib/mg_128')`.  
 
 `midigrid.lua` and `device_config.lua` the script should automatically detect which device you are running and use the correct profile
 
